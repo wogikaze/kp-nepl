@@ -1,0 +1,11 @@
+{
+  "task": {
+    "program": [["main.nepl", "src/{tasklabel}.nepl"]],
+    "submit": "src/{tasklabel}.nepl",
+    "testdir": "tests/{tasklabel}"
+  },
+  "contest": {
+    "static": []
+  }
+}
+
